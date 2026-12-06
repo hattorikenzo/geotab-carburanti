@@ -1,10 +1,10 @@
 {
   "fonte": "MIMIT",
-  "data_estrazione": "2026-12-04",
+  "data_estrazione": "2026-12-05",
   "verifica_data_estrazione": "preambolo CSV",
-  "aggiornato_utc": "2026-12-05T16:29:52.286824+00:00",
+  "aggiornato_utc": "2026-12-06T16:29:46.864294+00:00",
   "impianti_con_prezzi": 21633,
-  "file_prezzi_modificati": 9973,
+  "file_prezzi_modificati": 11626,
   "righe_prezzo_scartate": 0,
   "nota": "Griglia geografica preservata. La data di aggiornamento non sostituisce dtComu."
 }
